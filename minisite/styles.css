@@ -1,0 +1,108 @@
+body {
+    font-family: "Play", sans-serif;
+    margin: auto;
+    text-align: center;
+}
+
+.banner {
+    background-color: #16a34a;
+    display: flex;
+    gap: 10px;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.banner img {
+    height: 100px;
+    width: 100px;
+    margin: 20px;
+    border-radius: 50%;
+}
+
+.banner h1 {
+    color: white;
+    font-size: 50px;
+}
+
+ul {
+    list-style-type: none;
+}
+
+.tema {
+    font-size: 20px;
+    margin: 40px;
+}
+
+.analize p{
+    width: 1000px;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: left;
+}
+
+.redação img{
+    max-width: 700px;
+    margin-bottom: 50px;
+}
+
+li {
+    margin-bottom: 15px; 
+}
+
+li a {
+    display: inline-block; 
+    background-color: #38bdf8; 
+    border-radius: 20px;       
+    padding: 15px 25px; 
+    min-width: 250px; 
+    text-decoration: none;
+    color: white;       
+    font-size: 18px;
+    font-weight: bold;
+}
+
+li a:hover {
+    background-color: #0ea5e9; /* Um azul um pouco mais escuro */
+}
+
+.banner a {
+    display: inline-block; 
+    background-color: #38bdf8; 
+    border-radius: 20px;     
+    text-decoration: none;
+    color: white;       
+    font-weight: bold;
+
+    /* --- MUDANÇAS PARA DEIXAR MENOR --- */
+    
+    /* 1. Padding (enchimento) menor */
+    padding: 10px 20px; 
+    
+    /* 2. Fonte menor */
+    font-size: 16px;
+    
+    /* (A 'min-width: 250px' foi removida) */
+
+
+    /* --- MUDANÇAS PARA POSICIONAR NO CANTO --- */
+    
+    /* 3. "Mágica" do Flexbox: empurra o botão para a direita */
+    margin-left: auto; 
+
+    /* 4. Adiciona uma margem à direita (para ficar igual ao logo) */
+    margin-right: 20px; 
+}
+
+/* (Opcional) Adicione um hover específico para ele também */
+.banner a:hover {
+    background-color: #0ea5e9;
+}
+
+footer {
+    background-color: #16a34a;
+    color: #002e11;
+    margin: auto;
+    margin-bottom: auto;
+    padding: 10px;
+
+}
